@@ -908,22 +908,7 @@ h2 {
   line-height: 1.75;
 }
 
-.project-body .project-outcome {
-  min-height: 0;
-  margin: -5px 0 17px;
-  padding: 9px 11px;
-  border-left: 2px solid var(--orange);
-  background: #f3f5ef;
-  color: #526357;
-  font-size: 11px;
-  line-height: 1.6;
-}
-
-.project-outcome strong {
-  color: var(--ink);
-}
-
-.project-body .project-disclaimer {
+.project-body .project-credit {
   min-height: 0;
   margin: -7px 0 16px;
   color: #89938b;
