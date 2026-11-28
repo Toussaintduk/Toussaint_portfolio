@@ -509,17 +509,6 @@ h2 {
   height: 100%;
 }
 
-.project-cover-image {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.project-cover-image-ev {
-  object-position: center 60%;
-}
-
 .visual-paygo {
   background:
     radial-gradient(circle at 86% 22%, rgb(240 189 120 / 74%) 0 22px, transparent 23px),
