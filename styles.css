@@ -1059,12 +1059,14 @@ h2 {
   color: var(--orange);
 }
 
-.experience-section {
+.experience-section,
+.leadership-section {
   padding-block: 88px 96px;
   border-top: 1px solid var(--line);
 }
 
-.experience-section .section-heading {
+.experience-section .section-heading,
+.leadership-section .section-heading {
   margin-bottom: 42px;
 }
 
@@ -1108,6 +1110,18 @@ h2 {
   margin-bottom: 0;
   color: #637068;
   font-size: 12px;
+}
+
+.leadership-article-link {
+  color: #426c52;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.leadership-article-link:hover {
+  color: var(--orange);
 }
 
 .education-row {
@@ -1424,7 +1438,8 @@ h2 {
   }
 
   .work-section,
-  .experience-section {
+  .experience-section,
+  .leadership-section {
     padding-block: 65px 72px;
   }
 
