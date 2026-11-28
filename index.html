@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Portfolio of Toussaint Dukundimana, an electrical and computer engineering graduate student working across energy systems and data analytics."
+    >
+    <meta name="theme-color" content="#f5f4ef">
+    <title>Toussaint Dukundimana — Energy Systems &amp; Data</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="wordmark" href="#top" aria-label="Toussaint Dukundimana, home">
+          <span class="wordmark-mark">TD</span>
+          <span class="wordmark-name">Toussaint Dukundimana</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Open navigation"
+        >
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero shell" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Energy systems · Data · Impact</p>
+          <h1 id="hero-title">Making energy data work for <span>people.</span></h1>
+          <p class="hero-intro">
+            I’m Toussaint, an Electrical and Computer Engineering graduate student at Carnegie
+            Mellon University Africa. I work at the intersection of energy systems and data
+            analytics to help turn complex challenges into practical decisions.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="assets/Toussaint-Dukundimana-CV.pdf" download>
+              Download resume <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span>Kigali, Rwanda</span>
+            <span class="meta-separator" aria-hidden="true"></span>
+            <span>Open to meaningful collaboration</span>
+          </div>
+        </div>
+
+        <div class="hero-photos" aria-label="Toussaint's electrical engineering fieldwork">
+          <div class="photo-halo" aria-hidden="true"></div>
+          <figure class="hero-photo-main">
+            <img
+              src="assets/toussaint-field-visit.jpg"
+              alt="Toussaint at an electrical worksite wearing a hard hat and high-visibility vest"
+            >
+            <figcaption class="photo-caption">
+              <span>FIELD EXPERIENCE</span>
+              <strong>Electrical engineering, on site</strong>
+            </figcaption>
+          </figure>
+          <figure class="hero-photo-inset">
+            <img
+              src="assets/toussaint-substation.jpg"
+              alt="Toussaint at a power substation wearing a high-visibility vest"
+            >
+            <figcaption>POWER SYSTEMS · RWANDA</figcaption>
+          </figure>
+          <span class="photo-index">01 / FIELD NOTES</span>
+        </div>
+        <div class="hero-index" aria-hidden="true">01 — 07</div>
+      </section>
+
+      <section class="work-section section-shell" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected work <span class="eyebrow-line"></span></p>
+            <h2 id="work-title">Projects with a purpose.</h2>
+          </div>
+          <p class="section-note">
+            Recent GitHub projects exploring energy finance, access, and reliable power systems.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-type">Energy finance · PAYGo</span>
+            </div>
+            <div class="project-visual visual-paygo" aria-hidden="true">
+              <div class="paygo-summary">
+                <span>PORTFOLIO REVIEW</span>
+                <strong>25,685</strong>
+                <small>Contracts · West Africa</small>
+              </div>
+              <div class="paygo-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="paygo-outcome">INVEST WITH CONDITIONS</span>
+              <span class="visual-label">GOGLA PAYGO PERFORM</span>
+            </div>
+            <div class="project-body">
+              <h3>PAYGo solar portfolio investment analysis</h3>
+              <p>
+                Co-authored with Samuel Chukwuma, this analysis examines 25,685 West African
+                PAYGo solar contracts (2023–2026) using GOGLA’s PAYGo PERFORM framework to assess
+                repayment, portfolio-at-risk, customer cohorts, and potential losses.
+              </p>
+              <p class="project-outcome">
+                <strong>Recommendation:</strong> a cautious, staged “invest with conditions”
+                approach, subject to risk controls and improved reporting.
+              </p>
+              <div class="tag-list"><span>Python</span><span>Credit risk</span><span>PAYGo PERFORM</span></div>
+              <p class="project-disclaimer">
+                Academic analysis; the conditional investment recommendation is not an official
+                position of GOGLA or CMU-Africa.
+              </p>
+              <a
+                class="project-link"
+                href="https://github.com/Toussaintduk/Paygo-solar-investment-decision-Analysis"
+                target="_blank"
+                rel="noreferrer"
+              >View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-type">GIS · E-mobility</span>
+            </div>
+            <div class="project-visual visual-map" aria-hidden="true">
+              <svg viewBox="0 0 520 180">
+                <path d="M28 142 95 106l68 19 49-62 87 27 59-57 105 27" />
+                <path d="m47 38 51 24 72-19 53 41 75-42 64 24 69-29" />
+                <path d="m70 167 72-51 63 13 42-49 61 26 52-63 81 49" />
+                <circle cx="212" cy="63" r="8" />
+                <circle cx="357" cy="93" r="8" />
+                <circle cx="426" cy="61" r="8" />
+                <circle class="map-pin" cx="289" cy="105" r="11" />
+              </svg>
+              <span class="visual-label">RUBOCHI, NIGERIA</span>
+            </div>
+            <div class="project-body">
+              <h3>EV charging, mapped to local needs</h3>
+              <p>
+                A preliminary GIS screening of 71 candidate electric-motorcycle charging locations,
+                combining road access, settlement patterns, demand hubs, and nearby power
+                infrastructure.
+              </p>
+              <div class="tag-list"><span>Python</span><span>GeoPandas</span><span>OSMnx</span><span>Network analysis</span></div>
+              <a
+                class="project-link"
+                href="https://github.com/Toussaintduk/Nigeria-ev-charging-feasibility"
+                target="_blank"
+                rel="noreferrer"
+              >View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-type">Energy analytics</span>
+            </div>
+            <div class="project-visual visual-solar" aria-hidden="true">
+              <div class="solar-sun"></div>
+              <div class="solar-horizon"></div>
+              <div class="solar-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="visual-label">1,000 HOME SYSTEMS</span>
+            </div>
+            <div class="project-body">
+              <h3>Understanding solar home energy use</h3>
+              <p>
+                Hourly consumption analysis across 1,000 solar home systems, looking at daily
+                profiles, peak demand, usage clusters, and battery capacity needs.
+              </p>
+              <div class="tag-list"><span>Python</span><span>Pandas</span><span>Scikit-learn</span></div>
+              <a
+                class="project-link"
+                href="https://github.com/Toussaintduk/Solar-Home-system-Case-study-"
+                target="_blank"
+                rel="noreferrer"
+              >View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">04</span>
+              <span class="project-type">Microgrid performance</span>
+            </div>
+            <div class="project-visual visual-microgrid" aria-hidden="true">
+              <div class="microgrid-sun"></div>
+              <div class="microgrid-lines"><i></i><i></i><i></i></div>
+              <div class="microgrid-node node-solar">PV</div>
+              <div class="microgrid-node node-battery">BATTERY</div>
+              <div class="microgrid-node node-load">LOAD</div>
+              <span class="visual-label">NYABIHEKE HALL</span>
+            </div>
+            <div class="project-body">
+              <h3>Assessing a community microgrid</h3>
+              <p>
+                A data quality and performance study of the Nyabiheke Hall system, examining PV
+                yield, system efficiency, inverter headroom, and battery reserve.
+              </p>
+              <div class="tag-list"><span>Python</span><span>Pandas</span><span>Matplotlib</span></div>
+              <a
+                class="project-link"
+                href="https://github.com/Toussaintduk/Microgrid-Assessment-for-Nyabiheke-and-Kigeme-Refuge-Camp"
+                target="_blank"
+                rel="noreferrer"
+              >View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">05</span>
+              <span class="project-type">Electricity access</span>
+            </div>
+            <div class="project-visual visual-access" aria-hidden="true">
+              <div class="access-bars"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="access-labels"><span>CAPACITY</span><span>RELIABILITY</span><span>QUALITY</span></div>
+              <span class="visual-label">MULTI-TIER FRAMEWORK</span>
+            </div>
+            <div class="project-body">
+              <h3>Measuring electricity access in Nigeria</h3>
+              <p>
+                Applied the World Bank Multi-Tier Framework to household data to assess service
+                levels and surface opportunities to improve electricity access in North-West
+                Nigeria.
+              </p>
+              <div class="tag-list"><span>Data analysis</span><span>Electricity access</span><span>World Bank MTF</span></div>
+              <a
+                class="project-link"
+                href="https://github.com/Toussaintduk/MTF-Electricty-Acess-Nigeria-"
+                target="_blank"
+                rel="noreferrer"
+              >View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">06</span>
+              <span class="project-type">Climate · Community impact</span>
+            </div>
+            <div class="project-visual visual-azizi">
+              <img
+                class="azizi-cover"
+                src="assets/azizi-life-community-cover.jpg"
+                alt="Azizi Life artisans and volunteers gathered during a community visit in Rwanda"
+                loading="lazy"
+              >
+              <div class="azizi-cover-caption">
+                <span>ARTISAN COMMUNITY · RWANDA</span>
+                <strong>A journey of impact</strong>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Carbon footprint analysis for Azizi Life</h3>
+              <p>
+                Field research and emissions analysis for woven products and household cooking,
+                identifying practical carbon-saving opportunities such as solar lights and
+                efficient stoves.
+              </p>
+              <div class="tag-list"><span>Field research</span><span>KoboToolbox</span><span>Carbon analysis</span></div>
+              <a
+                class="project-link"
+                href="https://github.com/Toussaintduk/Azizi-Life-Carbon-Footprint-analysis-"
+                target="_blank"
+                rel="noreferrer"
+              >View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">07</span>
+              <span class="project-type">Machine learning</span>
+            </div>
+            <div class="project-visual visual-recommend" aria-hidden="true">
+              <div class="recommend-node recommend-source">PRODUCTS</div>
+              <div class="recommend-lines"><i></i><i></i></div>
+              <div class="recommend-node recommend-result">MATCH</div>
+              <span class="visual-label">CLUSTER · DISCOVER · RECOMMEND</span>
+            </div>
+            <div class="project-body">
+              <h3>Product clustering &amp; recommendations</h3>
+              <p>
+                Explored product groups with KNN, PCA, and UMAP, then developed content-based and
+                collaborative recommendation approaches using Python and scikit-learn.
+              </p>
+              <div class="tag-list"><span>Python</span><span>KNN</span><span>PCA / UMAP</span><span>Recommendations</span></div>
+              <a
+                class="project-link"
+                href="https://github.com/Toussaintduk/Amazon-Clustering-and-recommendation-system"
+                target="_blank"
+                rel="noreferrer"
+              >View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+        <a
+          class="all-projects-link"
+          href="https://github.com/Toussaintduk?tab=repositories"
+          target="_blank"
+          rel="noreferrer"
+        >More on GitHub <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="about-section section-shell" id="about" aria-labelledby="about-title">
+        <div class="about-heading">
+          <p class="eyebrow">A little about me <span class="eyebrow-line"></span></p>
+          <h2 id="about-title">Engineering for a more connected, sustainable future.</h2>
+        </div>
+        <div class="about-content">
+          <p>
+            My foundation is in electrical power engineering, and my current studies bring
+            computer engineering into the picture. I’m interested in how thoughtful analysis,
+            dependable infrastructure, and emerging technology can make energy services more
+            useful and accessible.
+          </p>
+          <p>
+            From solar home systems and community microgrids to EV charging and electricity-access
+            research, I enjoy working across the technical details and the human context behind
+            them.
+          </p>
+          <div class="skills-block">
+            <h3>Tools &amp; areas I work with</h3>
+            <div class="skill-list">
+              <span>Python</span><span>C</span><span>SQL</span><span>JavaScript</span>
+              <span>Data science</span><span>Supervised ML</span><span>Unsupervised ML</span>
+              <span>Power systems</span><span>Energy access</span><span>Data analysis</span>
+            </div>
+          </div>
+          <div class="recognition-strip">
+            <span class="recognition-year">2025</span>
+            <div>
+              <h3>Top 3 Winner · Open Data Hackathon</h3>
+              <p>
+                Recognized for AgriPulse, an AI-powered agriculture advisory project for
+                Ethiopian farmers.
+              </p>
+              <p class="recognition-note">
+                Also recognized on the Principal’s Roll of Honour (Years 3–4, 2024–2026) and
+                as Department Best Performer.
+              </p>
+              <div class="recognition-links">
+                <a
+                  href="https://openepi.io/articles/open-data-hackathon-2025"
+                  target="_blank"
+                  rel="noreferrer"
+                >Read the OpenEPI feature <span aria-hidden="true">↗</span></a>
+                <a
+                  href="assets/AgriPulse-Agriculture-Advisory-2025.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                >View AgriPulse project PDF <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-section section-shell" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Experience <span class="eyebrow-line"></span></p>
+            <h2 id="experience-title">Learning by doing.</h2>
+          </div>
+          <p class="section-note">A mix of field experience, engineering, and analytical work.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">MAR 2026 — SEP 2026</span>
+            <div>
+              <h3>Project Control Engineer</h3>
+              <p class="timeline-org">African Energy Hub Ltd · Kigali, Rwanda</p>
+              <p>
+                Coordinated estimates, schedules, and progress for MV/LV and EV charger projects;
+                managed project data, scope, contracts, and contractor reporting.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">JUL 2024 — AUG 2024</span>
+            <div>
+              <h3>Data Analyst</h3>
+              <p class="timeline-org">University of Manchester &amp; Azizi Life · Ruhango, Rwanda</p>
+              <p>
+                Worked with field data to assess product carbon footprints and community impacts,
+                and identify clean-energy and carbon-saving interventions.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">MAR 2024 — MAY 2024</span>
+            <div>
+              <h3>Electrical Engineer Intern</h3>
+              <p class="timeline-org">Rwanda Energy Group · Kigali, Rwanda</p>
+              <p>
+                Supported MV/LV line and transformer work, meter installations, overhead-line
+                troubleshooting, and SCADA monitoring at Shango Substation.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="education-row">
+          <p class="eyebrow">Education</p>
+          <div>
+            <h3>MSc, Electrical &amp; Computer Engineering</h3>
+            <p>Carnegie Mellon University Africa <span>·</span> July 2026 — May 2028</p>
+          </div>
+          <div>
+            <h3>BSc, Electrical Power Engineering</h3>
+            <p>University of Rwanda <span>·</span> May 2022 — July 2026</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Let’s connect <span class="eyebrow-line"></span></p>
+          <h2 id="contact-title">Good work starts with a conversation.</h2>
+          <p class="contact-copy">Interested in energy, data, or building technology with real-world impact? I’d be glad to connect.</p>
+        </div>
+        <div class="contact-actions">
+          <a
+            class="button button-light"
+            href="mailto:dukundesaint@gmail.com"
+            aria-label="Email dukundesaint@gmail.com"
+          >dukundesaint@gmail.com <span aria-hidden="true">↗</span></a>
+          <a class="contact-detail" href="tel:+250790466267">
+            +250 790 466 267 <span>CALL</span>
+          </a>
+          <a
+            class="contact-detail"
+            href="https://www.linkedin.com/in/toussaintdukundimana/"
+            target="_blank"
+            rel="noreferrer"
+          >LinkedIn profile <span>↗</span></a>
+          <a
+            class="contact-detail"
+            href="https://github.com/Toussaintduk"
+            target="_blank"
+            rel="noreferrer"
+          >GitHub profile <span>↗</span></a>
+          <a class="contact-cv" href="assets/Toussaint-Dukundimana-CV.pdf" download>Download my resume <span aria-hidden="true">↓</span></a>
+        </div>
+        <span class="contact-orbit" aria-hidden="true"></span>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <a class="footer-name" href="#top">Toussaint Dukundimana</a>
+      <span>Energy systems, data &amp; impact.</span>
+      <span>© <span id="current-year">2026</span></span>
+    </footer>
+  </body>
+</html>
