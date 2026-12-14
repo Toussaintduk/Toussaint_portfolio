@@ -4387,14 +4387,12 @@ h1 span { color: #70d8eb; }
 }
 
 /* Recolor the legacy green project illustrations into the current blue system. */
-.project-card:nth-child(-n + 5) .project-cover,
-.project-card:nth-child(7) .project-cover {
+.project-card.recolor-cover .project-cover {
   isolation: isolate;
   background: linear-gradient(135deg, #0c172c, #17364f);
 }
 
-.project-card:nth-child(-n + 5) .project-cover::after,
-.project-card:nth-child(7) .project-cover::after {
+.project-card.recolor-cover .project-cover::after {
   position: absolute;
   z-index: 1;
   inset: 0;
@@ -4405,13 +4403,11 @@ h1 span { color: #70d8eb; }
   pointer-events: none;
 }
 
-.project-card:nth-child(-n + 5) .project-cover-image,
-.project-card:nth-child(7) .project-cover-image {
+.project-card.recolor-cover .project-cover-image {
   filter: contrast(1.05) saturate(.72);
 }
 
-.project-card:nth-child(n + 2):nth-child(-n + 5) .project-cover-image,
-.project-card:nth-child(7) .project-cover-image {
+.project-card.recolor-dim .project-cover-image {
   filter: brightness(.72) contrast(1.12) saturate(.68);
 }
 
@@ -4515,4 +4511,31 @@ h1 span { color: #70d8eb; }
 
 .hero-slide.hero-slide-portrait .photo-caption {
   text-shadow: 0 2px 12px rgb(0 0 0 / 70%);
+}
+
+/* Every project card the same size: equal rows, link pinned to the bottom */
+.project-grid {
+  grid-auto-rows: 1fr;
+}
+
+.project-grid .project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-grid .project-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.project-grid .project-body .project-link {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+@media (max-width: 650px) {
+  .project-grid {
+    grid-auto-rows: auto;
+  }
 }
