@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Portfolio of Toussaint Dukundimana, an electrical and computer engineering graduate student working across energy systems and data analytics."
+      content="Portfolio of Toussaint Dukundimana, an Electrical and Computer Engineering graduate student at CMU-Africa working across energy systems, data science, and applied machine learning."
     >
     <meta name="theme-color" content="#f5f4ef">
-    <title>Toussaint Dukundimana — Energy Systems &amp; Data</title>
+    <title>Toussaint Dukundimana — Energy, Data Science &amp; Applied ML</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -20,12 +20,10 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <canvas class="bg-canvas" aria-hidden="true"></canvas>
     <header class="site-header">
       <nav class="nav shell" aria-label="Main navigation">
-        <a class="wordmark" href="#top" aria-label="Toussaint Dukundimana, home">
-          <span class="wordmark-mark">TD</span>
-          <span class="wordmark-name">Toussaint Dukundimana</span>
-        </a>
         <button
           class="nav-toggle"
           type="button"
@@ -39,6 +37,7 @@
         <div class="nav-links" id="nav-links">
           <a href="#work">Work</a>
           <a href="#about">About</a>
+          <a href="#certifications">Certifications</a>
           <a href="#experience">Experience</a>
           <a href="#leadership">Leadership</a>
           <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
@@ -49,12 +48,13 @@
     <main id="main">
       <section class="hero shell" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> Energy systems · Data · Impact</p>
-          <h1 id="hero-title">Making energy data work for <span>people.</span></h1>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Energy · Data Science · Applied ML</p>
+          <h1 id="hero-title">Giving data meaning. <span>Turning insight into action.</span></h1>
           <p class="hero-intro">
             I’m Toussaint, an Electrical and Computer Engineering graduate student at Carnegie
-            Mellon University Africa. I work at the intersection of energy systems and data
-            analytics to help turn complex challenges into practical decisions.
+            Mellon University Africa. I connect hands-on power engineering with data science and
+            applied machine learning to turn complex energy and infrastructure challenges into
+            practical, reliable solutions.
           </p>
           <div class="hero-actions">
             <a class="button button-dark" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
@@ -69,28 +69,81 @@
           </div>
         </div>
 
-        <div class="hero-photos" aria-label="Toussaint's electrical engineering fieldwork">
+        <div class="hero-photos hero-slideshow" data-hero-slideshow aria-label="Photo highlights">
           <div class="photo-halo" aria-hidden="true"></div>
-          <figure class="hero-photo-main">
+          <figure class="hero-slide is-active" data-hero-slide aria-hidden="false">
             <img
-              src="assets/toussaint-field-visit.jpg"
-              alt="Toussaint at an electrical worksite wearing a hard hat and high-visibility vest"
+              src="assets/rwamagana-solar-station.jpg"
+              alt="Toussaint visiting the 8.5 MW grid-connected solar farm at Rwamagana Solar Power Station"
             >
             <figcaption class="photo-caption">
-              <span>FIELD EXPERIENCE</span>
-              <strong>Electrical engineering, on site</strong>
+              <span>RWAMAGANA SOLAR POWER STATION</span>
+              <strong>8.5 MW grid-connected solar farm</strong>
             </figcaption>
           </figure>
-          <figure class="hero-photo-inset">
+          <figure class="hero-slide" data-hero-slide aria-hidden="true">
             <img
-              src="assets/toussaint-substation.jpg"
-              alt="Toussaint at a power substation wearing a high-visibility vest"
+              src="assets/ai-robotics-lab.jpg"
+              alt="Toussaint beside a Pepper social robot in an AI and robotics laboratory"
             >
-            <figcaption>POWER SYSTEMS · RWANDA</figcaption>
+            <figcaption class="photo-caption">
+              <span>AI / ROBOTICS LAB</span>
+              <strong>Exploring human-centered robotics</strong>
+            </figcaption>
           </figure>
-          <span class="photo-index">01 / FIELD NOTES</span>
+          <div class="slide-controls" role="group" aria-label="Choose a photo">
+            <button class="is-active" type="button" data-slide-to="0" aria-label="Show Rwamagana Solar Power Station photo" aria-pressed="true"></button>
+            <button type="button" data-slide-to="1" aria-label="Show AI and Robotics Lab photo" aria-pressed="false"></button>
+          </div>
+          <span class="slide-status" aria-live="polite">01 / 02</span>
         </div>
-        <div class="hero-index" aria-hidden="true">01 — 07</div>
+        <div class="hero-index" aria-hidden="true">01 — 11</div>
+      </section>
+
+      <section class="focus-section section-shell" aria-labelledby="focus-title">
+        <h2 class="visually-hidden" id="focus-title">Focus areas</h2>
+        <div class="focus-grid">
+          <button class="focus-card spotlight" type="button" data-filter-target="energy">
+            <span class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+            </span>
+            <span class="focus-label">01 · Energy</span>
+            <strong>Energy systems &amp; access</strong>
+            <span class="focus-text">Power systems, solar home systems, microgrids, e-mobility, and electricity-access measurement.</span>
+            <span class="focus-cta">See energy projects <span aria-hidden="true">→</span></span>
+          </button>
+          <button class="focus-card spotlight" type="button" data-filter-target="data">
+            <span class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+            </span>
+            <span class="focus-label">02 · Data Science</span>
+            <strong>Analysis that informs decisions</strong>
+            <span class="focus-text">Cleaning, exploring, and modelling real-world field and portfolio data with Python, SQL, and geospatial tools.</span>
+            <span class="focus-cta">See data projects <span aria-hidden="true">→</span></span>
+          </button>
+          <button class="focus-card spotlight" type="button" data-filter-target="ml">
+            <span class="focus-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><path d="M7 6.8 10.2 11M7 17.2l3.2-4.2M14 12h3"/></svg>
+            </span>
+            <span class="focus-label">03 · Applied ML</span>
+            <strong>Machine learning, applied</strong>
+            <span class="focus-text">Supervised and unsupervised learning, clustering, and recommendation systems used on practical problems.</span>
+            <span class="focus-cta">See ML projects <span aria-hidden="true">→</span></span>
+          </button>
+        </div>
+
+        <div class="logo-strip" aria-labelledby="logo-strip-title">
+          <p class="eyebrow" id="logo-strip-title">Organizations I’ve worked with <span class="eyebrow-line"></span></p>
+          <ul class="logo-row">
+            <li><span class="logo-art"><img src="assets/logos/reg.png" alt="" loading="lazy"></span><span>Rwanda Energy Group</span></li>
+            <li><span class="logo-art"><img src="assets/logos/african-energy-hub.png" alt="" loading="lazy"></span><span>African Energy Hub</span></li>
+            <li><span class="logo-art"><img src="assets/logos/azizi.png" alt="" loading="lazy"></span><span>Azizi Life</span></li>
+            <li><span class="logo-art"><img src="assets/logos/manchester.png" alt="" loading="lazy"></span><span>University of Manchester</span></li>
+            <li><span class="logo-art"><img src="assets/logos/undp.svg" alt="" loading="lazy"></span><span>UNDP ICPSD</span></li>
+            <li><span class="logo-art"><img src="assets/logos/unv.svg" alt="" loading="lazy"></span><span>UN Volunteers</span></li>
+            <li><span class="logo-art"><img src="assets/logos/unleash-blue.png" alt="" loading="lazy"></span><span>UNLEASH</span></li>
+          </ul>
+        </div>
       </section>
 
       <section class="work-section section-shell" id="work" aria-labelledby="work-title">
@@ -100,12 +153,22 @@
             <h2 id="work-title">Projects with a purpose.</h2>
           </div>
           <p class="section-note">
-            Recent GitHub projects exploring energy finance, access, and reliable power systems.
+            Selected work across energy, SQL, embedded systems, Power BI, and machine learning.
           </p>
         </div>
 
+        <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+          <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-chip" type="button" data-filter="energy" aria-pressed="false">Energy</button>
+          <button class="filter-chip" type="button" data-filter="data" aria-pressed="false">Data Science</button>
+          <button class="filter-chip" type="button" data-filter="ml" aria-pressed="false">Applied ML</button>
+          <button class="filter-chip" type="button" data-filter="bi" aria-pressed="false">Power BI</button>
+          <button class="filter-chip" type="button" data-filter="embedded" aria-pressed="false">Embedded</button>
+          <span class="filter-count" aria-live="polite"><span id="project-count">11</span> projects</span>
+        </div>
+
         <div class="project-grid">
-          <article class="project-card project-featured">
+          <article data-domains="energy data" class="spotlight project-card project-featured">
             <div class="project-top">
               <span class="project-number">01</span>
               <span class="project-type">Energy Finance · PAYGo</span>
@@ -120,19 +183,8 @@
             </div>
             <div class="project-body">
               <h3>PAYGo Solar Financing and Investment Decisions</h3>
-              <p>
-                This project explores the financial sustainability of Pay-As-You-Go (PAYGo) solar
-                businesses and the investment risks associated with expanding electricity access.
-                Drawing on repayment data from 25,685 solar financing contracts in West Africa,
-                the study examines portfolio performance, customer repayment behavior, and credit
-                risk to inform investment decisions.
-              </p>
-              <p class="project-credit">
-                Co-authored with Samuel Chukwuma through the Energy Data Analytics course at
-                Carnegie Mellon University Africa. This project was completed in partnership with
-                <a href="https://gogla.org/" target="_blank" rel="noreferrer">GOGLA</a>.
-              </p>
-              <div class="tag-list"><span>Python</span><span>Credit risk</span><span>PAYGo PERFORM</span></div>
+              <p>Investment decision analysis for GOGLA on investing in PAYGo solar home systems, based on PAYGo PERFORM KPIs (PAR, PVP, and PVFin) across 25,685 PAYGo solar home system contracts.</p>
+              <div class="tag-list"><span>Python</span><span>GOGLA PAYGo PERFORM</span><span>PAR · PVP · PVFin</span><span>Credit risk</span></div>
               <a
                 class="project-link"
                 href="https://github.com/Toussaintduk/Paygo-solar-investment-decision-Analysis"
@@ -142,7 +194,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article data-domains="energy data" class="spotlight project-card">
             <div class="project-top">
               <span class="project-number">02</span>
               <span class="project-type">Electric Mobility · Infrastructure Planning</span>
@@ -157,18 +209,7 @@
             </div>
             <div class="project-body">
               <h3>Planning Electric Motorcycle Charging Infrastructure in Nigeria</h3>
-              <p>
-                This project examines the feasibility of integrating electric motorcycle charging
-                infrastructure with existing electricity systems in Nigeria. Using Rubochi, Federal
-                Capital Territory (FCT) as a case study, it considers charging demand, available
-                energy infrastructure, and geographic factors to inform the planning of electric
-                motorcycle charging networks.
-              </p>
-              <p class="project-credit">
-                Developed with technical guidance from Dr. Bello Salman, Technical Advisor at
-                Nigeria's Rural Electrification Agency (REA), in the context of the
-                Nigerian–Korean Energy Project.
-              </p>
+              <p>Assessed where electric-motorcycle charging could integrate with existing power infrastructure in Rubochi, Nigeria.</p>
               <div class="tag-list"><span>Python</span><span>GeoPandas</span><span>OSMnx</span><span>Network analysis</span></div>
               <a
                 class="project-link"
@@ -179,7 +220,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article data-domains="energy data ml" class="spotlight project-card">
             <div class="project-top">
               <span class="project-number">03</span>
               <span class="project-type">Solar Energy · Product Design</span>
@@ -194,14 +235,7 @@
             </div>
             <div class="project-body">
               <h3>Solar Home Systems</h3>
-              <p>
-                This project explores how household electricity consumption patterns can inform
-                the design of affordable and reliable solar home systems. Using anonymized research
-                data associated with Bboxx, covering 1,000 solar home systems, the study
-                investigates variations in electricity demand and daily usage patterns to inform
-                solar panel sizing, battery storage requirements, and product configurations
-                suited to different household needs.
-              </p>
+              <p>Analyzed usage patterns from 1,000 Bboxx solar home systems to inform panel sizing, battery storage, and product tier design.</p>
               <div class="tag-list"><span>Python</span><span>Pandas</span><span>Scikit-learn</span></div>
               <a
                 class="project-link"
@@ -212,7 +246,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article data-domains="energy data" class="spotlight project-card">
             <div class="project-top">
               <span class="project-number">04</span>
               <span class="project-type">Microgrids · Energy Systems</span>
@@ -227,13 +261,7 @@
             </div>
             <div class="project-body">
               <h3>Performance and Reliability of Community Microgrids</h3>
-              <p>
-                This project examines the operational performance of solar microgrids in the
-                Nyabiheke and Kigeme refugee camps in Rwanda. It considers whether the systems are
-                meeting expected performance levels, identifies potential operational limitations,
-                and explores their capacity to accommodate additional electricity demand while
-                maintaining reliable service.
-              </p>
+              <p>Evaluated reliability and expansion capacity for solar microgrids serving Nyabiheke and Kigeme refugee camps.</p>
               <div class="tag-list"><span>Python</span><span>Pandas</span><span>Matplotlib</span></div>
               <a
                 class="project-link"
@@ -244,7 +272,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article data-domains="energy data" class="spotlight project-card">
             <div class="project-top">
               <span class="project-number">05</span>
               <span class="project-type">Electricity Access · Development</span>
@@ -259,13 +287,7 @@
             </div>
             <div class="project-body">
               <h3>Understanding Electricity Access in North-West Nigeria</h3>
-              <p>
-                This project explores household electricity access in North-West Nigeria using the
-                World Bank Multi-Tier Framework (MTF). Moving beyond electricity connection rates,
-                it examines the quality, reliability, affordability, and availability of
-                electricity services to provide a broader understanding of household energy access
-                and areas where improvements may be needed.
-              </p>
+              <p>Applied the World Bank Multi-Tier Framework to assess electricity quality, reliability, affordability, and availability.</p>
               <div class="tag-list"><span>Data analysis</span><span>Electricity access</span><span>World Bank MTF</span></div>
               <a
                 class="project-link"
@@ -276,7 +298,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article data-domains="energy data" class="spotlight project-card">
             <div class="project-top">
               <span class="project-number">06</span>
               <span class="project-type">Climate · Community Research</span>
@@ -295,14 +317,7 @@
             </div>
             <div class="project-body">
               <h3>Carbon Footprint and Sustainable Practices at Azizi Life</h3>
-              <p>
-                Conducted in collaboration with volunteers from the University of Manchester, this
-                project examines the environmental footprint of artisan products and household
-                cooking practices associated with Azizi Life in Rwanda. Through community
-                engagement, field research, and emissions assessment, the study explores practical
-                opportunities to reduce carbon emissions while considering local livelihoods and
-                existing community practices.
-              </p>
+              <p>Measured product and cooking emissions with artisan communities to identify practical, livelihood-aware carbon reductions.</p>
               <div class="tag-list"><span>Field research</span><span>KoboToolbox</span><span>Carbon analysis</span></div>
               <a
                 class="project-link"
@@ -313,7 +328,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article data-domains="data ml" class="spotlight project-card">
             <div class="project-top">
               <span class="project-number">07</span>
               <span class="project-type">Machine Learning · Data Science</span>
@@ -327,14 +342,8 @@
               >
             </div>
             <div class="project-body">
-              <h3>Product Clustering and Recommendation Systems</h3>
-              <p>
-                This project explores the application of machine learning to product
-                classification and recommendation systems. By examining similarities in product
-                characteristics and patterns in user preferences, it investigates approaches to
-                grouping related products and generating more relevant recommendations to support
-                product discovery.
-              </p>
+              <h3>Amazon Product Segmentation and Recommender System</h3>
+              <p>Segmented Amazon products into groups of similar items and built a recommender system that suggests relevant products, using KNN, PCA, and UMAP.</p>
               <div class="tag-list"><span>Python</span><span>KNN</span><span>PCA / UMAP</span><span>Recommendations</span></div>
               <a
                 class="project-link"
@@ -342,6 +351,74 @@
                 target="_blank"
                 rel="noreferrer"
               >View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article data-domains="data" class="spotlight project-card">
+            <div class="project-top">
+              <span class="project-number">08</span>
+              <span class="project-type">SQL · Water Access</span>
+            </div>
+            <div class="project-visual visual-maji" aria-hidden="true">
+              <svg viewBox="0 0 64 80"><path d="M32 3C24 18 9 34 9 49a23 23 0 0 0 46 0C55 34 40 18 32 3Z"/><path d="M20 51c2 9 8 13 17 14"/></svg>
+              <div class="maji-code"><span>60K RECORDS</span><strong>SELECT · JOIN · CTE</strong><small>repair priorities / audit checks</small></div>
+            </div>
+            <div class="project-body">
+              <h3>Maji Ndogo Clean Water Access</h3>
+              <p>Used MySQL to investigate 60,000 water-service records, flag pollution and audit anomalies, and prioritize infrastructure repairs.</p>
+              <div class="tag-list"><span>MySQL</span><span>Data quality</span><span>CTEs</span></div>
+              <a class="project-link" href="https://github.com/Toussaintduk/Clean-water-access-in-Maji-Ndogo-using-SQL-" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article data-domains="embedded" class="spotlight project-card">
+            <div class="project-top">
+              <span class="project-number">09</span>
+              <span class="project-type">Embedded Systems · Electronics</span>
+            </div>
+            <div class="project-visual visual-dice" aria-hidden="true">
+              <div class="dice-chip"><span></span><span></span><span></span><span></span><span></span><b>ATtiny2313</b></div>
+              <div class="dice-traces"></div>
+            </div>
+            <div class="project-body">
+              <h3>ATtiny2313 Electronic Dice</h3>
+              <p>Designed a seven-LED electronic dice with roll/reset controls, debouncing, random number generation, and Proteus simulation.</p>
+              <div class="tag-list"><span>Embedded C</span><span>ATtiny2313</span><span>Proteus</span></div>
+              <a class="project-link" href="https://github.com/Toussaintduk/electronic-dice-design-attiny2313" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article data-domains="data bi" class="spotlight project-card">
+            <div class="project-top">
+              <span class="project-number">10</span>
+              <span class="project-type">Power BI · Healthcare</span>
+            </div>
+            <div class="project-visual visual-clinic" aria-hidden="true">
+              <div class="clinic-kpis"><span><small>INPATIENT</small><strong>2018–21</strong></span><span><small>OUTPATIENT</small><strong>2018–21</strong></span></div>
+              <div class="clinic-chart"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="clinic-cross">+</span>
+            </div>
+            <div class="project-body">
+              <h3>Clinic Waiting-List Dashboard</h3>
+              <p>Built Power BI views of 2018–2021 inpatient and outpatient waiting lists, organized by specialty for operational monitoring.</p>
+              <div class="tag-list"><span>Power BI</span><span>Healthcare</span><span>Data modelling</span></div>
+              <a class="project-link" href="https://github.com/Toussaintduk/Clinic-dashboard" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article data-domains="data bi" class="spotlight project-card project-wide">
+            <div class="project-top">
+              <span class="project-number">11</span>
+              <span class="project-type">Power BI · People Analytics</span>
+            </div>
+            <div class="project-visual project-cover dashboard-cover">
+              <img class="project-cover-image" src="assets/project-hr-dashboard-cover.png" alt="Power BI human resources dashboard showing employee and attrition metrics" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Human Resources Analytics Dashboard</h3>
+              <p>Visualized 1,413 employee records and a 15% attrition rate across age, job role, income, education, and workforce trends.</p>
+              <div class="tag-list"><span>Power BI</span><span>Python</span><span>HR analytics</span></div>
+              <a class="project-link" href="https://github.com/Toussaintduk/Human_Resource_dashboard" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a>
             </div>
           </article>
         </div>
@@ -360,35 +437,23 @@
         </div>
         <div class="about-content">
           <p>
-            My foundation is in electrical power engineering, and my current studies bring
-            computer engineering into the picture. I’m interested in how thoughtful analysis,
-            dependable infrastructure, and emerging technology can make energy services more
-            useful and accessible.
+            My foundation is in electrical power engineering, from substations and MV/LV lines to
+            project control for EV chargers. Through ALX’s Data Science programme, the Stanford &amp;
+            DeepLearning.AI machine learning courses, and the Frontier Tech Leaders ML Bootcamp, I
+            added data science and applied machine learning to that foundation.
           </p>
           <p>
             From solar home systems and community microgrids to EV charging and electricity-access
             research, I enjoy working across the technical details and the human context behind
             them.
           </p>
-          <div class="skills-block">
-            <h3>Tools &amp; areas I work with</h3>
-            <div class="skill-list">
-              <span>Python</span><span>C</span><span>SQL</span><span>JavaScript</span>
-              <span>Data science</span><span>Supervised ML</span><span>Unsupervised ML</span>
-              <span>Power systems</span><span>Energy access</span><span>Data analysis</span>
-            </div>
-          </div>
           <div class="recognition-strip">
             <span class="recognition-year">2025</span>
             <div>
-              <h3>Top 3 Winner · Open Data Hackathon</h3>
+              <h3>Second Runner-Up · Open Data Hackathon</h3>
               <p>
                 Recognized for AgriPulse, an AI-powered agriculture advisory project for
                 Ethiopian farmers.
-              </p>
-              <p class="recognition-note">
-                Also recognized on the Principal’s Roll of Honour (Years 3–4, 2024–2026) and
-                as Department Best Performer.
               </p>
               <div class="recognition-links">
                 <a
@@ -396,15 +461,90 @@
                   target="_blank"
                   rel="noreferrer"
                 >Read the OpenEPI feature <span aria-hidden="true">↗</span></a>
-                <a
-                  href="assets/AgriPulse-Agriculture-Advisory-2025.pdf"
-                  target="_blank"
-                  rel="noreferrer"
-                >View AgriPulse project PDF <span aria-hidden="true">↗</span></a>
               </div>
             </div>
           </div>
         </div>
+      </section>
+
+      <section class="cert-section section-shell" id="certifications" aria-labelledby="cert-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Certifications <span class="eyebrow-line"></span></p>
+            <h2 id="cert-title">Continuous learning, verified.</h2>
+          </div>
+          <p class="section-note">Pick a skill to highlight matching credentials. Each credential links to the issuer’s verification page where one exists.</p>
+        </div>
+
+        <div class="filter-bar cert-filter" role="group" aria-label="Highlight certifications by skill">
+          <button class="filter-chip is-active" type="button" data-cert-skill="all" aria-pressed="true">All</button>
+          <button class="filter-chip" type="button" data-cert-skill="data" aria-pressed="false">Data Science</button>
+          <button class="filter-chip" type="button" data-cert-skill="ml" aria-pressed="false">Machine Learning</button>
+          <button class="filter-chip" type="button" data-cert-skill="python" aria-pressed="false">Python</button>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card tilt" data-skills="data python">
+            <div class="cert-inner">
+              <div class="cert-head">
+                <span class="logo-box"><img src="assets/logos/alx.svg" alt="ALX Africa" loading="lazy"></span>
+                <span class="cert-badge">13-month programme</span>
+              </div>
+              <h3>ALX Data Science Programme</h3>
+              <p class="cert-issuer">ALX Africa · ExploreAI Academy</p>
+              <p class="cert-desc">Data science with professional development skills, covering the workflow from analysis to modelling.</p>
+              <div class="cert-skills"><span>Data science</span><span>Python</span><span>SQL</span></div>
+              <a class="cert-btn" href="https://intranet.alxswe.com/certificates/2MZRypFh8J" target="_blank" rel="noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="cert-card tilt" data-skills="ml">
+            <div class="cert-inner">
+              <div class="cert-head">
+                <span class="logo-pair">
+                  <span class="logo-box logo-box-sm"><img src="assets/logos/sdg-ai-lab.png" alt="SDG AI Lab" loading="lazy"></span>
+                  <span class="logo-box logo-box-sm"><img src="assets/logos/undp.svg" alt="UNDP" loading="lazy"></span>
+                </span>
+                <span class="cert-badge">Bootcamp</span>
+              </div>
+              <h3>Frontier Tech Leaders: ML Bootcamp</h3>
+              <p class="cert-issuer">UN Technology Bank · UNDP ICPSD · SDG AI Lab</p>
+              <p class="cert-desc">Machine learning training for young technologists from least developed countries, focused on AI solutions for the SDGs.</p>
+              <div class="cert-skills"><span>Machine learning</span><span>AI for SDGs</span></div>
+              <span class="cert-btn cert-btn-static">Certificate of Completion</span>
+            </div>
+          </article>
+
+          <article class="cert-card cert-coursera tilt" data-skills="ml python data">
+            <div class="cert-inner">
+              <div class="cert-head">
+                <span class="logo-box"><img src="assets/logos/coursera.svg" alt="Coursera" loading="lazy"><span class="logo-word">coursera</span></span>
+                <span class="cert-badge cert-badge-blue">6 courses</span>
+              </div>
+              <div class="course-toggle" role="tablist" aria-label="Coursera course tracks">
+                <button type="button" role="tab" id="ct-ml" aria-controls="cp-ml" aria-selected="true">Machine Learning</button>
+                <button type="button" role="tab" id="ct-py" aria-controls="cp-py" aria-selected="false" tabindex="-1">Python</button>
+              </div>
+              <div class="course-panel" role="tabpanel" id="cp-ml" aria-labelledby="ct-ml">
+                <p class="cert-issuer">DeepLearning.AI &amp; Stanford Online</p>
+                <ul class="course-list">
+                  <li><span>Supervised Machine Learning: Regression and Classification</span><a href="https://coursera.org/verify/25CZO3EG4GTK" target="_blank" rel="noreferrer" aria-label="Verify Supervised Machine Learning: Regression and Classification on Coursera">Verify <span aria-hidden="true">↗</span></a></li>
+                  <li><span>Advanced Learning Algorithms</span><a href="https://coursera.org/verify/Z3749D315Z2P" target="_blank" rel="noreferrer" aria-label="Verify Advanced Learning Algorithms on Coursera">Verify <span aria-hidden="true">↗</span></a></li>
+                  <li><span>Unsupervised Learning, Recommenders, Reinforcement Learning</span><a href="https://coursera.org/verify/7VFOLLE6BJHX" target="_blank" rel="noreferrer" aria-label="Verify Unsupervised Learning, Recommenders, Reinforcement Learning on Coursera">Verify <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+              <div class="course-panel" role="tabpanel" id="cp-py" aria-labelledby="ct-py" hidden>
+                <p class="cert-issuer">University of Michigan</p>
+                <ul class="course-list">
+                  <li><span>Programming for Everybody (Getting Started with Python)</span><a href="https://coursera.org/verify/2BQ3B2WRR2CV" target="_blank" rel="noreferrer" aria-label="Verify Programming for Everybody (Getting Started with Python) on Coursera">Verify <span aria-hidden="true">↗</span></a></li>
+                  <li><span>Python Data Structures</span><a href="https://coursera.org/verify/94Y83KJJ16KF" target="_blank" rel="noreferrer" aria-label="Verify Python Data Structures on Coursera">Verify <span aria-hidden="true">↗</span></a></li>
+                  <li><span>Capstone: Retrieving, Processing, and Visualizing Data with Python</span><a href="https://coursera.org/verify/6UR7472YHYO6" target="_blank" rel="noreferrer" aria-label="Verify Capstone: Retrieving, Processing, and Visualizing Data with Python on Coursera">Verify <span aria-hidden="true">↗</span></a></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
       </section>
 
       <section class="experience-section section-shell" id="experience" aria-labelledby="experience-title">
@@ -418,18 +558,19 @@
         <div class="timeline">
           <article class="timeline-item">
             <span class="timeline-date">MAR 2026 — SEP 2026</span>
-            <div>
+            <div class="timeline-body">
               <h3>Project Control Engineer</h3>
               <p class="timeline-org">African Energy Hub Ltd · Kigali, Rwanda</p>
               <p>
-                Coordinated estimates, schedules, and progress for MV/LV and EV charger projects;
-                managed project data, scope, contracts, and contractor reporting.
+                Coordinated company projects involving MV/LV network construction and power-line
+                relocation. Developed installation schedules for EV chargers and managed project
+                documentation and reporting.
               </p>
             </div>
           </article>
           <article class="timeline-item">
             <span class="timeline-date">JUL 2024 — AUG 2024</span>
-            <div>
+            <div class="timeline-body">
               <h3>Data Analyst</h3>
               <p class="timeline-org">University of Manchester &amp; Azizi Life · Ruhango, Rwanda</p>
               <p>
@@ -440,7 +581,7 @@
           </article>
           <article class="timeline-item">
             <span class="timeline-date">MAR 2024 — MAY 2024</span>
-            <div>
+            <div class="timeline-body">
               <h3>Electrical Engineer Intern</h3>
               <p class="timeline-org">Rwanda Energy Group · Kigali, Rwanda</p>
               <p>
@@ -453,78 +594,144 @@
 
         <div class="education-row">
           <p class="eyebrow">Education</p>
-          <div>
+          <div class="edu-item">
             <h3>MSc, Electrical &amp; Computer Engineering</h3>
             <p>Carnegie Mellon University Africa <span>·</span> July 2026 — May 2028</p>
           </div>
-          <div>
+          <div class="edu-item">
             <h3>BSc, Electrical Power Engineering</h3>
             <p>University of Rwanda <span>·</span> May 2022 — July 2026</p>
           </div>
         </div>
       </section>
 
-      <section class="leadership-section section-shell" id="leadership" aria-labelledby="leadership-title">
+      <section class="volunteer-section section-shell" id="leadership" aria-labelledby="volunteer-title">
+        <span class="anchor-alias" id="volunteering" aria-hidden="true"></span>
         <div class="section-heading">
           <div>
-            <p class="eyebrow">Beyond professional roles <span class="eyebrow-line"></span></p>
-            <h2 id="leadership-title">Leadership &amp; Community Engagement</h2>
+            <p class="eyebrow">Leadership &amp; service <span class="eyebrow-line"></span></p>
+            <h2 id="volunteer-title">Leading through contribution.</h2>
           </div>
-          <p class="section-note">Contributing through innovation, communication, and community support.</p>
+          <p class="section-note">Select an organization to explore the role, contribution, and outcome.</p>
         </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <span class="timeline-date">2023</span>
-            <div>
-              <h3>UNLEASH Innovation Lab 2023</h3>
-              <p class="timeline-org">Participant · SDG 7: Affordable and Clean Energy</p>
-              <p>
-                Participated in the UNLEASH Innovation Lab, engaging in collaborative innovation
-                activities focused on sustainable energy challenges and potential solutions.
-              </p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-date">2024</span>
-            <div>
-              <h3>UNLEASH Hack Rwanda 2024</h3>
-              <p class="timeline-org">Communication &amp; Partnership Lead · Organizing Team</p>
-              <p>
-                Supported event organization through stakeholder communication, partnership
-                coordination, sponsorship outreach, and engagement with participating organizations.
-              </p>
-              <p>
-                <a
-                  class="leadership-article-link"
-                  href="https://unleash.org/youth-employment-in-rwanda-through-digital-innovation/"
-                  target="_blank"
-                  rel="noreferrer"
-                >Read UNLEASH Article</a>
-              </p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-date">JUL 2023 — AUG 2025</span>
-            <div>
-              <h3>Empower Forum — University of Rwanda</h3>
-              <p class="timeline-org">Communication Officer &amp; Project Support Team Member</p>
-              <p>
-                Coordinated student engagement activities, supported technical knowledge-sharing
-                sessions, mentoring, outreach, and community initiatives.
-              </p>
-            </div>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-date">OCT 2024 — JAN 2025</span>
-            <div>
-              <h3>UNDP ICPSD</h3>
-              <p class="timeline-org">Community Communication &amp; Administrative Support · United Nations Volunteer</p>
-              <p>
-                Supported international learning activities, communication among participants,
-                mentoring, and coordination of machine learning training sessions.
-              </p>
-            </div>
-          </article>
+
+        <div class="vol-explorer">
+          <div class="vol-tabs" role="tablist" aria-label="Leadership and service organizations" aria-orientation="vertical">
+            <button class="vol-tab" role="tab" id="tab-unv" aria-controls="panel-unv" aria-selected="true" type="button">
+              <span class="vol-tab-logo"><img src="assets/logos/unv.svg" alt="" class="logo-wide"></span>
+              <span class="vol-tab-text"><strong>UN Volunteers</strong><small>UNDP ICPSD · 2024–25</small></span>
+            </button>
+            <button class="vol-tab" role="tab" id="tab-azizi" aria-controls="panel-azizi" aria-selected="false" tabindex="-1" type="button">
+              <span class="vol-tab-logo"><img src="assets/logos/azizi.png" alt=""></span>
+              <span class="vol-tab-text"><strong>Azizi Life × Manchester</strong><small>Team Rwanda · 2024</small></span>
+            </button>
+            <button class="vol-tab" role="tab" id="tab-unleash" aria-controls="panel-unleash" aria-selected="false" tabindex="-1" type="button">
+              <span class="vol-tab-logo"><img src="assets/logos/unleash-blue.png" alt=""></span>
+              <span class="vol-tab-text"><strong>UNLEASH</strong><small>Innovation Lab &amp; Hack · 2023–24</small></span>
+            </button>
+            <button class="vol-tab" role="tab" id="tab-empower" aria-controls="panel-empower" aria-selected="false" tabindex="-1" type="button">
+              <span class="vol-tab-logo"><img src="assets/logos/university-of-rwanda.png" alt=""></span>
+              <span class="vol-tab-text"><strong>Empower Forum</strong><small>University of Rwanda · 2023–25</small></span>
+            </button>
+          </div>
+
+          <div class="vol-panels">
+            <article class="vol-panel" role="tabpanel" id="panel-unv" aria-labelledby="tab-unv" tabindex="0">
+              <div class="vol-panel-head">
+                <div class="vol-logos">
+                  <img src="assets/logos/unv.svg" alt="UN Volunteers" class="logo-wide">
+                  <img src="assets/logos/undp.svg" alt="UNDP" class="logo-tall">
+                </div>
+                <span class="vol-pill">SDG 4 · Quality Education</span>
+              </div>
+              <p class="vol-kicker">OCT 2024 — JAN 2025 · ONLINE</p>
+              <h3>Community Communication &amp; Administration Support</h3>
+              <p class="vol-org">United Nations Volunteer with the UNDP Istanbul International Center for Private Sector in Development (ICPSD)</p>
+              <div class="vol-stats">
+                <div><strong data-count="20">20</strong><span>hours / week</span></div>
+                <div><strong data-count="12">12</strong><span>weeks</span></div>
+                <div><strong data-count="240">240</strong><span>hours contributed</span></div>
+              </div>
+              <ul class="vol-points">
+                <li>Supported international learning activities and communication among participants.</li>
+                <li>Helped coordinate machine learning training sessions and mentoring for the programme community.</li>
+                <li>Handled administrative support for programme delivery across time zones.</li>
+              </ul>
+              <p class="vol-recognition"><span aria-hidden="true">★</span> Received a Certificate of Appreciation from United Nations Volunteers (Jan 2025)</p>
+            </article>
+
+            <article class="vol-panel" role="tabpanel" id="panel-azizi" aria-labelledby="tab-azizi" tabindex="0" hidden>
+              <div class="vol-panel-head">
+                <div class="vol-logos">
+                  <img src="assets/logos/azizi.png" alt="Azizi Life">
+                  <img src="assets/logos/manchester.png" alt="The University of Manchester">
+                </div>
+                <span class="vol-pill">Climate · Livelihoods</span>
+              </div>
+              <figure class="vol-photo">
+                <img src="assets/azizi-life-community-cover.jpg" alt="Azizi Life artisans and volunteers gathered during a community visit in Rwanda" loading="lazy">
+              </figure>
+              <p class="vol-kicker">JUL 2024 — AUG 2024 · MUHANGA &amp; RUHANGO, RWANDA</p>
+              <h3>Team Rwanda 2024: Volunteer &amp; Data Analyst</h3>
+              <p class="vol-org">Azizi Life, in collaboration with students from the University of Manchester</p>
+              <ul class="vol-points">
+                <li>Worked with University of Manchester students on field research with Azizi Life’s artisan communities.</li>
+                <li>Collected and analysed field data to estimate product carbon footprints and household cooking emissions.</li>
+                <li>Identified clean-energy and carbon-saving interventions that fit local livelihoods.</li>
+              </ul>
+              <p class="vol-recognition"><span aria-hidden="true">★</span> Received a Certificate of Volunteering from Azizi Life’s co-founders for dedication and commitment</p>
+              <a class="vol-link" href="#work" data-filter-target="energy">See the carbon footprint project <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="vol-panel" role="tabpanel" id="panel-unleash" aria-labelledby="tab-unleash" tabindex="0" hidden>
+              <div class="vol-panel-head">
+                <div class="vol-logos">
+                  <img src="assets/logos/unleash-blue.png" alt="UNLEASH" class="logo-round">
+                </div>
+                <span class="vol-pill">SDG 7 · Clean Energy</span>
+              </div>
+              <div class="vol-stats">
+                <div><strong data-count="1000">1,000</strong><span>young innovators</span></div>
+                <div><strong data-count="136">136</strong><span>nationalities</span></div>
+                <div><strong>1st</strong><span>UNLEASH Lab in Africa</span></div>
+              </div>
+              <ol class="vol-steps">
+                <li>
+                  <span class="vol-step-date">DEC 2023</span>
+                  <div>
+                    <h3>UNLEASH Innovation Lab: Participant</h3>
+                    <p>Selected from thousands of applicants for a week-long lab in Kigali. Worked in a team on problem framing, ideation, and a final pitch to judges, focusing on affordable and clean energy.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="vol-step-date">2024</span>
+                  <div>
+                    <h3>UNLEASH Hack Rwanda: Communication &amp; Partnership Lead</h3>
+                    <p>Helped organize a local innovation sprint through stakeholder communication, partnership coordination, sponsorship outreach, and engagement with participating organizations.</p>
+                    <a class="vol-link" href="https://unleash.org/youth-employment-in-rwanda-through-digital-innovation/" target="_blank" rel="noreferrer">Read the UNLEASH article <span aria-hidden="true">↗</span></a>
+                  </div>
+                </li>
+              </ol>
+              <p class="vol-recognition"><span aria-hidden="true">★</span> Certified as an UNLEASH Hacks Organizer (Oct 2024)</p>
+            </article>
+
+            <article class="vol-panel" role="tabpanel" id="panel-empower" aria-labelledby="tab-empower" tabindex="0" hidden>
+              <div class="vol-panel-head">
+                <div class="vol-logos">
+                  <img src="assets/logos/university-of-rwanda.png" alt="University of Rwanda" class="logo-round">
+                </div>
+                <span class="vol-pill">Student community</span>
+              </div>
+              <p class="vol-kicker">JUL 2023 — AUG 2025 · UNIVERSITY OF RWANDA</p>
+              <h3>Communication Officer &amp; Project Support Team Member</h3>
+              <p class="vol-org">Empower Forum, University of Rwanda</p>
+              <ul class="vol-points">
+                <li>Coordinated student engagement activities and communication.</li>
+                <li>Supported technical knowledge-sharing sessions and mentoring.</li>
+                <li>Contributed to outreach and community initiatives.</li>
+              </ul>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -535,6 +742,11 @@
           <p class="contact-copy">Interested in energy, data, or building technology with real-world impact? I’d be glad to connect.</p>
         </div>
         <div class="contact-actions">
+          <a
+            class="button button-light"
+            href="mailto:tdukundi@andrew.cmu.edu"
+            aria-label="Email tdukundi@andrew.cmu.edu"
+          >tdukundi@andrew.cmu.edu <span aria-hidden="true">↗</span></a>
           <a
             class="button button-light"
             href="mailto:dukundesaint@gmail.com"
@@ -561,10 +773,11 @@
       </section>
     </main>
 
+    <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+
     <footer class="site-footer shell">
-      <a class="footer-name" href="#top">Toussaint Dukundimana</a>
-      <span>Energy systems, data &amp; impact.</span>
-      <span>© <span id="current-year">2026</span></span>
+      <span>Energy · Data Science · Applied ML</span>
+      <a class="footer-name" href="#top">&copy; <span id="current-year">2026</span> Toussaint Dukundimana</a>
     </footer>
   </body>
 </html>
