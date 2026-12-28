@@ -4504,7 +4504,7 @@ h1 span { color: #70d8eb; }
 }
 
 .hero-slide.hero-slide-portrait img {
-  filter: grayscale(1) contrast(1.08) brightness(1.02);
+  filter: grayscale(1) contrast(1.12) brightness(.9);
   -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
 }
